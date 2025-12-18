@@ -1,0 +1,19 @@
+// 타입스크립트 컴파일러 옵션 설정 파일
+{
+  "compilerOptions": {
+    "target": "es5",
+    "module": "esnext",
+    "outDir": "dist",
+    /*
+      strict 옵션은 strictNullChecks 옵션의 상위 옵션이다
+      그렇기 때문에 strict 옵션이 켜져있으면 자동으로 하위 옵션인 strictNullChecks 옵션도 켜진다.
+    */
+    "strict": true,
+    // "strictNullChecks": false,
+    "moduleDetection": "force"
+  },
+  "ts-node": {
+    "esm": true
+  },
+  "include": ["src"]
+}
